@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+env/
+kernel10/
+.venv/
+
+# Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Jupyter notebooks checkpoints
+*.ipynb_checkpoints/
+
+# Model cache folders
+models_cache/
+transformers_cache/
+huggingface_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
